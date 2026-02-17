@@ -1,0 +1,678 @@
+country,region,year,total_events,fatalities,violent_events,battles,civilian_violence,protests,conflict
+Angola,Middle Africa,2015,2,0,1,0,1,0,0
+Angola,Middle Africa,2016,45,115,25,15,10,19,1
+Angola,Middle Africa,2017,91,67,40,19,21,43,0
+Angola,Middle Africa,2018,72,41,25,4,20,40,0
+Angola,Middle Africa,2019,65,24,12,1,10,48,0
+Angola,Middle Africa,2020,128,73,37,3,32,87,0
+Angola,Middle Africa,2021,166,150,15,0,15,150,1
+Angola,Middle Africa,2022,181,107,21,6,15,152,1
+Angola,Middle Africa,2023,218,90,26,3,21,148,0
+Angola,Middle Africa,2024,114,112,21,4,17,61,1
+Bahrain,Middle East,2016,3707,8,14,2,8,3669,0
+Bahrain,Middle East,2017,4544,30,46,12,12,4491,0
+Bahrain,Middle East,2018,1987,0,10,0,10,1959,0
+Bahrain,Middle East,2019,840,2,6,0,6,815,0
+Bahrain,Middle East,2020,350,0,12,0,12,301,0
+Bahrain,Middle East,2021,1220,0,32,0,32,1158,0
+Bahrain,Middle East,2022,751,0,16,0,16,700,0
+Bahrain,Middle East,2023,854,0,6,0,6,837,0
+Bahrain,Middle East,2024,867,0,6,0,6,850,0
+Benin,Western Africa,2016,17,22,6,3,3,10,0
+Benin,Western Africa,2017,39,15,7,4,3,30,0
+Benin,Western Africa,2018,40,31,19,3,16,20,0
+Benin,Western Africa,2019,65,37,16,7,9,46,0
+Benin,Western Africa,2020,164,64,65,21,44,89,0
+Benin,Western Africa,2021,164,93,49,18,30,99,0
+Benin,Western Africa,2022,255,168,125,42,79,59,1
+Benin,Western Africa,2023,356,216,235,54,157,63,1
+Benin,Western Africa,2024,411,270,233,50,175,70,1
+Botswana,Southern Africa,2015,2,0,0,0,0,2,0
+Botswana,Southern Africa,2016,6,1,1,0,1,5,0
+Botswana,Southern Africa,2017,5,0,0,0,0,5,0
+Botswana,Southern Africa,2018,12,2,0,0,0,12,0
+Botswana,Southern Africa,2019,12,0,0,0,0,12,0
+Botswana,Southern Africa,2020,14,7,5,0,5,9,0
+Botswana,Southern Africa,2021,11,1,3,0,3,8,0
+Botswana,Southern Africa,2022,16,4,0,0,0,16,0
+Botswana,Southern Africa,2023,25,7,2,0,2,22,0
+Botswana,Southern Africa,2024,9,2,1,0,1,7,0
+Brunei,Southeast Asia,2020,1,0,0,0,0,0,0
+Brunei,Southeast Asia,2023,1,0,0,0,0,1,0
+Burkina Faso,Western Africa,2015,3,0,0,0,0,3,0
+Burkina Faso,Western Africa,2016,104,81,24,15,9,76,0
+Burkina Faso,Western Africa,2017,205,117,87,35,47,95,1
+Burkina Faso,Western Africa,2018,401,303,224,79,124,115,1
+Burkina Faso,Western Africa,2019,889,2220,618,213,354,163,1
+Burkina Faso,Western Africa,2020,871,2304,651,243,337,96,1
+Burkina Faso,Western Africa,2021,1866,2374,1324,304,660,195,1
+Burkina Faso,Western Africa,2022,2711,4246,1640,515,637,176,1
+Burkina Faso,Western Africa,2023,2257,8497,1709,647,612,164,1
+Burkina Faso,Western Africa,2024,1666,7493,1315,606,386,153,1
+Burundi,Eastern Africa,2015,203,307,145,25,108,13,1
+Burundi,Eastern Africa,2016,1187,450,846,65,663,121,1
+Burundi,Eastern Africa,2017,839,285,660,23,592,168,1
+Burundi,Eastern Africa,2018,949,327,754,42,661,144,1
+Burundi,Eastern Africa,2019,803,305,619,82,508,97,1
+Burundi,Eastern Africa,2020,653,330,494,65,412,59,1
+Burundi,Eastern Africa,2021,607,305,520,49,446,53,1
+Burundi,Eastern Africa,2022,462,261,330,44,280,92,1
+Burundi,Eastern Africa,2023,331,199,234,21,211,51,1
+Burundi,Eastern Africa,2024,374,167,264,21,229,38,1
+Cambodia,Southeast Asia,2015,30,4,1,0,1,28,0
+Cambodia,Southeast Asia,2016,216,6,5,1,4,201,0
+Cambodia,Southeast Asia,2017,112,5,3,0,3,105,0
+Cambodia,Southeast Asia,2018,81,16,4,1,3,69,0
+Cambodia,Southeast Asia,2019,98,5,15,2,13,74,0
+Cambodia,Southeast Asia,2020,130,12,14,1,13,101,0
+Cambodia,Southeast Asia,2021,67,3,8,0,8,51,0
+Cambodia,Southeast Asia,2022,137,1,6,0,5,128,0
+Cambodia,Southeast Asia,2023,90,0,1,0,1,87,0
+Cambodia,Southeast Asia,2024,75,0,0,0,0,74,0
+Cameroon,Middle Africa,2015,7,23,7,1,0,0,0
+Cameroon,Middle Africa,2016,296,721,233,89,91,41,1
+Cameroon,Middle Africa,2017,419,741,305,113,116,65,1
+Cameroon,Middle Africa,2018,823,1664,676,303,355,40,1
+Cameroon,Middle Africa,2019,877,1300,705,253,436,60,1
+Cameroon,Middle Africa,2020,1529,1762,1123,435,645,192,1
+Cameroon,Middle Africa,2021,1493,1571,1103,531,504,162,1
+Cameroon,Middle Africa,2022,2183,1635,1526,659,815,170,1
+Cameroon,Middle Africa,2023,3726,2149,2602,1026,1502,181,1
+Cameroon,Middle Africa,2024,4409,2317,2903,994,1812,167,1
+Cape Verde,Western Africa,2020,60,0,2,0,2,58,0
+Cape Verde,Western Africa,2021,55,0,1,0,1,53,0
+Cape Verde,Western Africa,2022,50,0,1,1,0,49,0
+Cape Verde,Western Africa,2023,52,0,1,0,1,49,0
+Cape Verde,Western Africa,2024,53,0,1,1,0,49,0
+Central African Republic,Middle Africa,2015,22,22,11,4,7,7,0
+Central African Republic,Middle Africa,2016,286,739,213,88,123,44,1
+Central African Republic,Middle Africa,2017,437,1712,345,177,163,45,1
+Central African Republic,Middle Africa,2018,621,1161,450,216,229,47,1
+Central African Republic,Middle Africa,2019,304,596,180,75,102,54,1
+Central African Republic,Middle Africa,2020,570,442,352,132,217,62,1
+Central African Republic,Middle Africa,2021,768,1160,512,213,269,80,1
+Central African Republic,Middle Africa,2022,342,626,225,111,108,49,1
+Central African Republic,Middle Africa,2023,407,607,289,138,127,31,1
+Central African Republic,Middle Africa,2024,545,588,323,129,184,59,1
+Chad,Middle Africa,2015,2,28,2,0,1,0,0
+Chad,Middle Africa,2016,40,45,11,3,4,28,0
+Chad,Middle Africa,2017,26,296,21,11,8,5,1
+Chad,Middle Africa,2018,82,258,54,28,15,15,1
+Chad,Middle Africa,2019,210,565,116,51,47,61,1
+Chad,Middle Africa,2020,159,738,109,58,40,37,1
+Chad,Middle Africa,2021,248,831,120,64,50,116,1
+Chad,Middle Africa,2022,266,748,112,61,48,129,1
+Chad,Middle Africa,2023,180,301,93,37,56,65,1
+Chad,Middle Africa,2024,166,561,100,34,64,47,1
+Comoros,Eastern Africa,2020,24,2,8,1,6,16,0
+Comoros,Eastern Africa,2021,25,0,4,0,4,19,0
+Comoros,Eastern Africa,2022,27,2,2,0,2,23,0
+Comoros,Eastern Africa,2023,39,1,8,0,8,29,0
+Comoros,Eastern Africa,2024,68,3,6,0,5,43,0
+Democratic Republic of Congo,Middle Africa,2015,63,117,42,22,19,13,1
+Democratic Republic of Congo,Middle Africa,2016,962,1740,607,336,264,246,1
+Democratic Republic of Congo,Middle Africa,2017,1061,3210,728,448,273,234,1
+Democratic Republic of Congo,Middle Africa,2018,1865,3201,1401,654,738,259,1
+Democratic Republic of Congo,Middle Africa,2019,2616,3807,1634,718,905,723,1
+Democratic Republic of Congo,Middle Africa,2020,3561,6165,2496,1261,1230,835,1
+Democratic Republic of Congo,Middle Africa,2021,5226,7703,3944,1921,1963,874,1
+Democratic Republic of Congo,Middle Africa,2022,5361,8001,4114,1852,2171,704,1
+Democratic Republic of Congo,Middle Africa,2023,3599,5443,2473,1172,1232,513,1
+Democratic Republic of Congo,Middle Africa,2024,3173,5906,2139,1077,875,574,1
+Djibouti,Eastern Africa,2015,2,27,2,1,1,0,0
+Djibouti,Eastern Africa,2016,5,0,4,2,2,1,0
+Djibouti,Eastern Africa,2017,5,0,2,0,2,3,0
+Djibouti,Eastern Africa,2018,3,0,0,0,0,1,0
+Djibouti,Eastern Africa,2019,18,4,7,1,6,8,0
+Djibouti,Eastern Africa,2020,35,0,2,1,1,30,0
+Djibouti,Eastern Africa,2021,30,5,9,5,3,20,0
+Djibouti,Eastern Africa,2022,8,7,3,1,2,5,0
+Djibouti,Eastern Africa,2023,15,17,0,0,0,12,0
+Djibouti,Eastern Africa,2024,5,1,1,0,1,0,0
+East Timor,Southeast Asia,2020,20,0,3,1,2,11,0
+East Timor,Southeast Asia,2021,15,2,2,0,2,9,0
+East Timor,Southeast Asia,2022,9,2,2,0,2,6,0
+East Timor,Southeast Asia,2023,16,0,0,0,0,15,0
+East Timor,Southeast Asia,2024,11,0,1,0,1,10,0
+Equatorial Guinea,Middle Africa,2016,8,0,2,0,2,1,0
+Equatorial Guinea,Middle Africa,2017,9,5,5,0,5,3,0
+Equatorial Guinea,Middle Africa,2018,8,4,6,2,4,0,0
+Equatorial Guinea,Middle Africa,2019,3,1,2,0,2,1,0
+Equatorial Guinea,Middle Africa,2020,7,0,3,0,3,1,0
+Equatorial Guinea,Middle Africa,2021,3,108,1,0,1,1,1
+Equatorial Guinea,Middle Africa,2022,3,4,0,0,0,1,0
+Equatorial Guinea,Middle Africa,2023,2,0,0,0,0,2,0
+Equatorial Guinea,Middle Africa,2024,5,0,0,0,0,2,0
+Eritrea,Eastern Africa,2016,7,37,6,3,2,0,0
+Eritrea,Eastern Africa,2017,6,1,1,0,1,4,0
+Eritrea,Eastern Africa,2018,6,1,2,0,2,1,0
+Eritrea,Eastern Africa,2019,4,0,0,0,0,0,0
+Eritrea,Eastern Africa,2020,9,1,6,0,2,0,0
+Eritrea,Eastern Africa,2021,4,0,2,0,2,0,0
+Eritrea,Eastern Africa,2022,12,0,4,2,1,0,0
+Eritrea,Eastern Africa,2023,5,1,1,0,0,0,0
+Eritrea,Eastern Africa,2024,13,0,2,1,1,0,0
+Ethiopia,Eastern Africa,2015,280,272,21,12,7,259,1
+Ethiopia,Eastern Africa,2016,1216,2514,292,148,133,898,1
+Ethiopia,Eastern Africa,2017,494,1355,280,158,103,194,1
+Ethiopia,Eastern Africa,2018,887,1571,410,140,262,381,1
+Ethiopia,Eastern Africa,2019,317,670,104,45,53,197,1
+Ethiopia,Eastern Africa,2020,681,3403,537,348,168,126,1
+Ethiopia,Eastern Africa,2021,1878,8302,1532,1040,389,212,1
+Ethiopia,Eastern Africa,2022,1564,6212,1228,697,439,169,1
+Ethiopia,Eastern Africa,2023,1749,3750,1357,809,488,207,1
+Ethiopia,Eastern Africa,2024,3026,7558,2559,1731,699,127,1
+Gabon,Middle Africa,2016,26,7,2,1,1,20,0
+Gabon,Middle Africa,2017,19,0,2,0,2,17,0
+Gabon,Middle Africa,2018,30,0,3,1,2,24,0
+Gabon,Middle Africa,2019,47,6,4,2,2,38,0
+Gabon,Middle Africa,2020,36,4,1,0,1,32,0
+Gabon,Middle Africa,2021,46,4,5,1,4,39,0
+Gabon,Middle Africa,2022,54,0,4,1,3,48,0
+Gabon,Middle Africa,2023,87,2,6,1,5,67,0
+Gabon,Middle Africa,2024,45,1,5,0,5,37,0
+Gambia,Western Africa,2015,1,0,0,0,0,0,0
+Gambia,Western Africa,2016,14,4,3,1,2,6,0
+Gambia,Western Africa,2017,38,6,3,1,1,28,0
+Gambia,Western Africa,2018,12,3,1,1,0,10,0
+Gambia,Western Africa,2019,18,2,4,3,1,12,0
+Gambia,Western Africa,2020,28,3,4,1,3,22,0
+Gambia,Western Africa,2021,26,1,3,2,1,21,0
+Gambia,Western Africa,2022,7,4,3,2,1,4,0
+Gambia,Western Africa,2023,9,2,3,3,0,4,0
+Gambia,Western Africa,2024,7,0,2,0,2,5,0
+Ghana,Western Africa,2015,7,0,1,0,1,6,0
+Ghana,Western Africa,2016,121,42,21,10,11,96,0
+Ghana,Western Africa,2017,114,88,28,10,18,85,0
+Ghana,Western Africa,2018,100,23,32,14,18,62,0
+Ghana,Western Africa,2019,179,40,50,23,27,123,0
+Ghana,Western Africa,2020,355,65,85,25,60,258,0
+Ghana,Western Africa,2021,210,51,40,14,26,157,0
+Ghana,Western Africa,2022,261,120,74,21,53,173,1
+Ghana,Western Africa,2023,361,175,71,15,56,284,1
+Ghana,Western Africa,2024,471,144,97,30,67,332,1
+Guinea,Western Africa,2015,1,1,0,0,0,1,0
+Guinea,Western Africa,2016,47,4,8,3,5,37,0
+Guinea,Western Africa,2017,68,47,6,3,3,62,0
+Guinea,Western Africa,2018,141,40,23,7,16,115,0
+Guinea,Western Africa,2019,245,46,23,5,18,204,0
+Guinea,Western Africa,2020,658,146,59,19,40,573,1
+Guinea,Western Africa,2021,227,28,20,14,5,200,0
+Guinea,Western Africa,2022,233,40,26,10,14,192,0
+Guinea,Western Africa,2023,313,72,32,7,25,268,0
+Guinea,Western Africa,2024,287,65,30,3,25,237,0
+Guinea-Bissau,Western Africa,2016,3,0,0,0,0,3,0
+Guinea-Bissau,Western Africa,2017,16,0,1,0,1,13,0
+Guinea-Bissau,Western Africa,2018,9,0,0,0,0,9,0
+Guinea-Bissau,Western Africa,2019,11,1,0,0,0,10,0
+Guinea-Bissau,Western Africa,2020,22,8,6,3,3,8,0
+Guinea-Bissau,Western Africa,2021,20,0,3,0,3,17,0
+Guinea-Bissau,Western Africa,2022,33,12,12,2,10,19,0
+Guinea-Bissau,Western Africa,2023,33,5,6,1,5,21,0
+Guinea-Bissau,Western Africa,2024,29,11,3,0,3,18,0
+Indonesia,Southeast Asia,2015,56,24,9,3,6,45,0
+Indonesia,Southeast Asia,2016,434,52,60,14,46,365,0
+Indonesia,Southeast Asia,2017,331,53,81,16,63,239,0
+Indonesia,Southeast Asia,2018,1091,174,121,44,69,947,1
+Indonesia,Southeast Asia,2019,1627,202,176,53,117,1370,1
+Indonesia,Southeast Asia,2020,2005,134,181,67,111,1747,1
+Indonesia,Southeast Asia,2021,2225,138,219,110,88,1915,1
+Indonesia,Southeast Asia,2022,3453,266,157,48,108,3244,1
+Indonesia,Southeast Asia,2023,3561,219,239,92,145,3251,1
+Indonesia,Southeast Asia,2024,4029,164,260,81,166,3692,1
+Iran,Middle East,2016,1892,524,158,114,38,1692,1
+Iran,Middle East,2017,2740,332,114,56,52,2581,1
+Iran,Middle East,2018,3405,484,224,86,130,3134,1
+Iran,Middle East,2019,2931,938,120,68,38,2696,1
+Iran,Middle East,2020,2687,818,294,88,190,2123,1
+Iran,Middle East,2021,4617,386,286,100,166,4199,1
+Iran,Middle East,2022,5506,1394,414,88,318,4998,1
+Iran,Middle East,2023,4214,363,267,110,130,3751,1
+Iran,Middle East,2024,4102,668,271,124,74,3722,1
+Iraq,Middle East,2016,18183,108390,17187,5330,956,165,1
+Iraq,Middle East,2017,9215,60310,8666,3356,490,69,1
+Iraq,Middle East,2018,5788,9999,4904,1846,258,668,1
+Iraq,Middle East,2019,5503,6562,3791,1476,170,1434,1
+Iraq,Middle East,2020,8225,4713,4779,1908,276,2502,1
+Iraq,Middle East,2021,11265,4606,7685,3006,326,1894,1
+Iraq,Middle East,2022,12072,3367,9735,3740,226,1213,1
+Iraq,Middle East,2023,10241,2038,8086,2254,186,941,1
+Iraq,Middle East,2024,15958,1633,12385,2018,206,1053,1
+Israel,Middle East,2016,241,12,30,20,6,173,0
+Israel,Middle East,2017,502,14,24,12,4,460,0
+Israel,Middle East,2018,652,8,40,20,8,544,0
+Israel,Middle East,2019,813,8,38,14,18,621,0
+Israel,Middle East,2020,1831,0,16,4,10,1659,0
+Israel,Middle East,2021,1987,22,81,30,30,1721,0
+Israel,Middle East,2022,1313,32,36,10,24,1093,0
+Israel,Middle East,2023,5368,1811,1364,330,18,2983,1
+Israel,Middle East,2024,5855,87,2471,308,8,1928,0
+Ivory Coast,Western Africa,2015,3,12,1,1,0,2,0
+Ivory Coast,Western Africa,2016,65,88,14,12,2,49,0
+Ivory Coast,Western Africa,2017,105,43,25,18,7,78,0
+Ivory Coast,Western Africa,2018,74,16,25,13,12,45,0
+Ivory Coast,Western Africa,2019,226,46,30,12,18,188,0
+Ivory Coast,Western Africa,2020,463,151,68,41,26,380,1
+Ivory Coast,Western Africa,2021,239,51,49,20,23,176,0
+Ivory Coast,Western Africa,2022,131,47,45,22,22,69,0
+Ivory Coast,Western Africa,2023,101,27,17,3,14,77,0
+Ivory Coast,Western Africa,2024,177,20,30,6,23,109,0
+Jordan,Middle East,2016,130,128,20,16,2,105,1
+Jordan,Middle East,2017,128,32,8,4,0,116,0
+Jordan,Middle East,2018,882,36,50,38,10,821,0
+Jordan,Middle East,2019,863,48,40,36,2,814,0
+Jordan,Middle East,2020,429,22,22,22,0,388,0
+Jordan,Middle East,2021,455,16,18,18,0,422,0
+Jordan,Middle East,2022,541,28,28,24,4,510,0
+Jordan,Middle East,2023,497,14,18,16,2,450,0
+Jordan,Middle East,2024,344,6,4,2,0,327,0
+Kenya,Eastern Africa,2015,27,46,16,11,2,10,0
+Kenya,Eastern Africa,2016,295,227,96,48,36,189,1
+Kenya,Eastern Africa,2017,952,747,300,99,174,611,1
+Kenya,Eastern Africa,2018,642,456,240,89,126,369,1
+Kenya,Eastern Africa,2019,486,340,167,47,113,304,1
+Kenya,Eastern Africa,2020,586,354,213,79,122,354,1
+Kenya,Eastern Africa,2021,648,501,224,84,123,401,1
+Kenya,Eastern Africa,2022,1837,691,438,143,266,1221,1
+Kenya,Eastern Africa,2023,2537,1010,595,202,349,1659,1
+Kenya,Eastern Africa,2024,3369,792,478,178,275,2601,1
+Kuwait,Middle East,2016,15,0,2,2,0,11,0
+Kuwait,Middle East,2017,4,0,0,0,0,4,0
+Kuwait,Middle East,2018,5,0,0,0,0,5,0
+Kuwait,Middle East,2019,26,0,0,0,0,26,0
+Kuwait,Middle East,2020,25,2,0,0,0,20,0
+Kuwait,Middle East,2021,16,0,0,0,0,12,0
+Kuwait,Middle East,2022,22,0,0,0,0,16,0
+Kuwait,Middle East,2023,17,0,0,0,0,9,0
+Kuwait,Middle East,2024,12,0,0,0,0,1,0
+Laos,Southeast Asia,2015,6,3,6,5,1,0,0
+Laos,Southeast Asia,2016,8,9,8,2,5,0,0
+Laos,Southeast Asia,2017,8,4,5,1,3,3,0
+Laos,Southeast Asia,2018,3,0,1,0,1,1,0
+Laos,Southeast Asia,2019,4,2,2,0,2,0,0
+Laos,Southeast Asia,2020,4,2,2,1,1,1,0
+Laos,Southeast Asia,2021,2,1,1,1,0,1,0
+Laos,Southeast Asia,2022,2,0,0,0,0,2,0
+Laos,Southeast Asia,2023,1,0,1,0,1,0,0
+Laos,Southeast Asia,2024,1,0,0,0,0,1,0
+Lebanon,Middle East,2016,1003,330,405,218,16,565,1
+Lebanon,Middle East,2017,809,687,272,176,12,472,1
+Lebanon,Middle East,2018,585,30,80,68,6,492,0
+Lebanon,Middle East,2019,3767,32,74,46,24,3660,0
+Lebanon,Middle East,2020,3302,84,156,110,44,3106,0
+Lebanon,Middle East,2021,3461,54,138,126,10,3259,0
+Lebanon,Middle East,2022,1496,100,216,198,18,1210,1
+Lebanon,Middle East,2023,1497,143,268,206,28,1134,1
+Lebanon,Middle East,2024,656,92,180,84,4,361,0
+Lesotho,Southern Africa,2016,5,4,5,0,5,0,0
+Lesotho,Southern Africa,2017,2,4,2,1,1,0,0
+Lesotho,Southern Africa,2018,2,0,0,0,0,1,0
+Lesotho,Southern Africa,2019,11,6,3,1,2,8,0
+Lesotho,Southern Africa,2020,22,6,8,0,8,12,0
+Lesotho,Southern Africa,2021,29,9,6,0,6,22,0
+Lesotho,Southern Africa,2022,37,14,7,0,7,28,0
+Lesotho,Southern Africa,2023,18,12,8,0,8,10,0
+Lesotho,Southern Africa,2024,14,3,6,0,6,8,0
+Liberia,Western Africa,2015,7,0,0,0,0,7,0
+Liberia,Western Africa,2016,62,8,10,3,7,51,0
+Liberia,Western Africa,2017,57,7,7,4,3,47,0
+Liberia,Western Africa,2018,42,3,3,1,2,38,0
+Liberia,Western Africa,2019,79,11,4,0,4,71,0
+Liberia,Western Africa,2020,120,2,22,5,17,94,0
+Liberia,Western Africa,2021,54,7,8,1,7,45,0
+Liberia,Western Africa,2022,54,11,9,1,8,44,0
+Liberia,Western Africa,2023,67,9,3,0,3,61,0
+Liberia,Western Africa,2024,44,6,2,0,2,41,0
+Madagascar,Eastern Africa,2015,9,5,3,2,1,6,0
+Madagascar,Eastern Africa,2016,105,177,43,29,12,62,1
+Madagascar,Eastern Africa,2017,170,210,118,58,60,52,1
+Madagascar,Eastern Africa,2018,121,142,64,30,34,52,1
+Madagascar,Eastern Africa,2019,332,351,237,131,106,81,1
+Madagascar,Eastern Africa,2020,318,358,195,118,77,84,1
+Madagascar,Eastern Africa,2021,356,303,173,87,85,152,1
+Madagascar,Eastern Africa,2022,365,364,163,90,73,175,1
+Madagascar,Eastern Africa,2023,805,512,379,231,146,285,1
+Madagascar,Eastern Africa,2024,732,471,389,220,168,197,1
+Malawi,Eastern Africa,2015,7,2,1,0,1,6,0
+Malawi,Eastern Africa,2016,63,23,5,0,5,57,0
+Malawi,Eastern Africa,2017,49,19,1,0,1,48,0
+Malawi,Eastern Africa,2018,48,16,5,0,5,43,0
+Malawi,Eastern Africa,2019,119,27,6,0,6,108,0
+Malawi,Eastern Africa,2020,249,60,15,1,14,227,0
+Malawi,Eastern Africa,2021,219,44,19,0,19,199,0
+Malawi,Eastern Africa,2022,211,39,9,0,8,199,0
+Malawi,Eastern Africa,2023,204,53,9,1,7,184,0
+Malawi,Eastern Africa,2024,150,59,4,1,3,140,0
+Malaysia,Southeast Asia,2018,196,14,15,4,10,172,0
+Malaysia,Southeast Asia,2019,224,15,24,2,22,183,0
+Malaysia,Southeast Asia,2020,88,2,4,0,4,50,0
+Malaysia,Southeast Asia,2021,145,13,15,3,12,96,0
+Malaysia,Southeast Asia,2022,159,4,4,0,4,140,0
+Malaysia,Southeast Asia,2023,157,0,1,0,1,130,0
+Malaysia,Southeast Asia,2024,249,3,3,1,2,119,0
+Mali,Western Africa,2015,11,42,11,9,1,0,0
+Mali,Western Africa,2016,164,315,139,69,39,15,1
+Mali,Western Africa,2017,469,940,404,183,127,37,1
+Mali,Western Africa,2018,745,1746,575,202,261,75,1
+Mali,Western Africa,2019,816,1872,584,185,294,151,1
+Mali,Western Africa,2020,1259,2786,986,424,432,182,1
+Mali,Western Africa,2021,1343,1879,1002,327,492,153,1
+Mali,Western Africa,2022,1844,4824,1323,474,611,131,1
+Mali,Western Africa,2023,2124,3992,1501,465,707,114,1
+Mali,Western Africa,2024,1896,3880,1430,418,593,63,1
+Mauritania,Western Africa,2015,1,0,0,0,0,1,0
+Mauritania,Western Africa,2016,23,0,1,0,1,21,0
+Mauritania,Western Africa,2017,56,2,3,0,1,52,0
+Mauritania,Western Africa,2018,69,3,3,2,1,61,0
+Mauritania,Western Africa,2019,128,3,3,0,3,125,0
+Mauritania,Western Africa,2020,339,4,8,3,4,327,0
+Mauritania,Western Africa,2021,281,1,2,0,1,277,0
+Mauritania,Western Africa,2022,228,3,4,3,1,218,0
+Mauritania,Western Africa,2023,251,9,6,2,4,236,0
+Mauritania,Western Africa,2024,283,5,4,0,2,273,0
+Mauritius,Eastern Africa,2020,64,2,8,0,8,56,0
+Mauritius,Eastern Africa,2021,121,2,6,0,6,113,0
+Mauritius,Eastern Africa,2022,150,3,15,0,15,135,0
+Mauritius,Eastern Africa,2023,117,2,9,0,9,108,0
+Mauritius,Eastern Africa,2024,118,2,4,0,4,105,0
+Mayotte,Eastern Africa,2020,18,0,0,0,0,18,0
+Mayotte,Eastern Africa,2021,41,1,2,1,0,39,0
+Mayotte,Eastern Africa,2022,44,3,3,1,2,39,0
+Mayotte,Eastern Africa,2023,73,0,0,0,0,71,0
+Mayotte,Eastern Africa,2024,151,1,1,0,1,149,0
+Mozambique,Eastern Africa,2015,3,0,1,0,1,2,0
+Mozambique,Eastern Africa,2016,125,105,92,37,55,13,1
+Mozambique,Eastern Africa,2017,100,129,40,13,27,55,1
+Mozambique,Eastern Africa,2018,145,212,90,17,72,32,1
+Mozambique,Eastern Africa,2019,354,691,273,42,231,61,1
+Mozambique,Eastern Africa,2020,644,1773,533,127,384,42,1
+Mozambique,Eastern Africa,2021,485,1830,392,193,179,36,1
+Mozambique,Eastern Africa,2022,608,924,470,140,319,71,1
+Mozambique,Eastern Africa,2023,421,309,171,61,95,142,1
+Mozambique,Eastern Africa,2024,1072,674,295,101,173,519,1
+Myanmar,Southeast Asia,2015,83,24,46,38,7,34,0
+Myanmar,Southeast Asia,2016,1101,613,784,455,153,258,1
+Myanmar,Southeast Asia,2017,1091,1407,792,481,171,235,1
+Myanmar,Southeast Asia,2018,1102,259,785,477,134,257,1
+Myanmar,Southeast Asia,2019,1856,1647,1247,755,244,475,1
+Myanmar,Southeast Asia,2020,1489,696,1153,504,304,203,1
+Myanmar,Southeast Asia,2021,18444,11692,7312,2381,2067,7794,1
+Myanmar,Southeast Asia,2022,19127,23528,11313,4438,2491,3395,1
+Myanmar,Southeast Asia,2023,18221,21382,12681,5255,2095,2268,1
+Myanmar,Southeast Asia,2024,16364,20078,12775,5088,1741,1207,1
+Namibia,Southern Africa,2015,1,0,0,0,0,1,0
+Namibia,Southern Africa,2016,46,0,1,0,0,43,0
+Namibia,Southern Africa,2017,27,2,2,1,1,25,0
+Namibia,Southern Africa,2018,33,1,0,0,0,33,0
+Namibia,Southern Africa,2019,46,4,3,0,3,41,0
+Namibia,Southern Africa,2020,92,0,4,0,4,87,0
+Namibia,Southern Africa,2021,135,2,7,0,7,128,0
+Namibia,Southern Africa,2022,91,3,2,0,2,89,0
+Namibia,Southern Africa,2023,103,4,4,0,3,98,0
+Namibia,Southern Africa,2024,56,6,7,0,6,47,0
+Niger,Western Africa,2015,2,5,2,2,0,0,0
+Niger,Western Africa,2016,81,367,59,46,6,18,1
+Niger,Western Africa,2017,55,240,40,26,11,11,1
+Niger,Western Africa,2018,167,506,109,40,64,29,1
+Niger,Western Africa,2019,370,725,264,47,183,42,1
+Niger,Western Africa,2020,549,1126,421,106,275,36,1
+Niger,Western Africa,2021,429,1498,323,80,204,25,1
+Niger,Western Africa,2022,983,1007,569,142,397,25,1
+Niger,Western Africa,2023,782,1158,432,127,260,65,1
+Niger,Western Africa,2024,777,1865,446,186,180,34,1
+Nigeria,Western Africa,2015,119,731,49,20,20,67,1
+Nigeria,Western Africa,2016,1405,4886,695,337,283,668,1
+Nigeria,Western Africa,2017,1641,4948,864,383,364,727,1
+Nigeria,Western Africa,2018,2047,6159,1287,476,711,643,1
+Nigeria,Western Africa,2019,2438,5952,1499,620,784,815,1
+Nigeria,Western Africa,2020,3939,8487,2610,1035,1344,1220,1
+Nigeria,Western Africa,2021,4589,10969,3269,1329,1743,1132,1
+Nigeria,Western Africa,2022,4894,10942,3377,1176,1992,1244,1
+Nigeria,Western Africa,2023,4704,8788,3285,1188,1876,1067,1
+Nigeria,Western Africa,2024,5771,9908,4092,1704,2147,1255,1
+Oman,Middle East,2016,2,0,0,0,0,0,0
+Oman,Middle East,2018,3,0,0,0,0,3,0
+Oman,Middle East,2019,4,0,0,0,0,4,0
+Oman,Middle East,2020,5,0,0,0,0,0,0
+Oman,Middle East,2021,25,0,0,0,0,25,0
+Oman,Middle East,2023,7,0,0,0,0,7,0
+Oman,Middle East,2024,12,20,10,2,8,0,0
+Palestine,Middle East,2016,1068,82,26,22,4,1042,0
+Palestine,Middle East,2017,2071,72,12,10,0,2044,0
+Palestine,Middle East,2018,7761,500,12,2,2,7744,1
+Palestine,Middle East,2019,5501,110,38,6,26,5437,1
+Palestine,Middle East,2020,5551,42,42,22,18,5484,0
+Palestine,Middle East,2021,8518,114,46,22,20,8452,1
+Palestine,Middle East,2022,10613,92,46,30,14,10551,0
+Palestine,Middle East,2023,11360,300,86,58,18,11249,1
+Palestine,Middle East,2024,8489,478,268,186,28,8047,1
+Philippines,Southeast Asia,2016,3393,4532,3086,397,2570,193,1
+Philippines,Southeast Asia,2017,3164,4353,2598,716,1773,415,1
+Philippines,Southeast Asia,2018,2148,2105,1804,490,1215,208,1
+Philippines,Southeast Asia,2019,1935,1729,1503,414,1028,334,1
+Philippines,Southeast Asia,2020,1750,1505,1299,467,800,334,1
+Philippines,Southeast Asia,2021,1360,1180,995,368,578,282,1
+Philippines,Southeast Asia,2022,1236,930,838,347,451,287,1
+Philippines,Southeast Asia,2023,1272,858,784,309,427,414,1
+Philippines,Southeast Asia,2024,1024,651,617,247,341,349,1
+Qatar,Middle East,2017,1,0,0,0,0,0,0
+Qatar,Middle East,2019,4,0,0,0,0,4,0
+Qatar,Middle East,2020,6,0,0,0,0,2,0
+Qatar,Middle East,2021,20,0,0,0,0,15,0
+Qatar,Middle East,2022,14,0,0,0,0,10,0
+Qatar,Middle East,2023,20,0,0,0,0,17,0
+Qatar,Middle East,2024,2,0,0,0,0,0,0
+Republic of Congo,Middle Africa,2015,2,0,0,0,0,1,0
+Republic of Congo,Middle Africa,2016,39,78,27,12,6,4,0
+Republic of Congo,Middle Africa,2017,17,21,5,3,2,9,0
+Republic of Congo,Middle Africa,2018,15,28,6,0,6,6,0
+Republic of Congo,Middle Africa,2019,16,2,1,0,1,14,0
+Republic of Congo,Middle Africa,2020,14,1,1,0,1,13,0
+Republic of Congo,Middle Africa,2021,32,10,8,1,7,23,0
+Republic of Congo,Middle Africa,2022,19,9,4,0,4,11,0
+Republic of Congo,Middle Africa,2023,10,6,2,0,2,6,0
+Republic of Congo,Middle Africa,2024,6,1,0,0,0,4,0
+Reunion,Eastern Africa,2020,72,0,0,0,0,72,0
+Reunion,Eastern Africa,2021,115,0,0,0,0,115,0
+Reunion,Eastern Africa,2022,111,0,2,0,2,109,0
+Reunion,Eastern Africa,2023,178,0,1,0,1,175,0
+Reunion,Eastern Africa,2024,134,0,0,0,0,134,0
+Rwanda,Eastern Africa,2015,1,0,0,0,0,0,0
+Rwanda,Eastern Africa,2016,9,8,7,5,2,1,0
+Rwanda,Eastern Africa,2017,7,4,4,0,4,1,0
+Rwanda,Eastern Africa,2018,34,49,23,3,19,5,0
+Rwanda,Eastern Africa,2019,53,85,49,8,40,2,0
+Rwanda,Eastern Africa,2020,47,63,39,1,37,2,0
+Rwanda,Eastern Africa,2021,33,31,27,7,19,3,0
+Rwanda,Eastern Africa,2022,23,16,17,5,11,5,0
+Rwanda,Eastern Africa,2023,20,8,12,2,9,3,0
+Rwanda,Eastern Africa,2024,20,11,13,1,12,3,0
+"Saint Helena, Ascension and Tristan da Cunha",Southern Africa,2020,2,0,0,0,0,2,0
+Sao Tome and Principe,Middle Africa,2020,2,0,0,0,0,2,0
+Sao Tome and Principe,Middle Africa,2021,9,1,1,0,1,7,0
+Sao Tome and Principe,Middle Africa,2022,12,5,2,1,1,9,0
+Sao Tome and Principe,Middle Africa,2023,9,0,0,0,0,9,0
+Sao Tome and Principe,Middle Africa,2024,10,0,1,0,1,8,0
+Saudi Arabia,Middle East,2015,757,1684,734,134,2,1,1
+Saudi Arabia,Middle East,2016,1192,2416,1118,244,8,11,1
+Saudi Arabia,Middle East,2017,1394,2818,1342,366,22,5,1
+Saudi Arabia,Middle East,2018,1389,1998,1229,300,6,5,1
+Saudi Arabia,Middle East,2019,351,854,253,72,4,3,1
+Saudi Arabia,Middle East,2020,167,32,45,8,6,5,0
+Saudi Arabia,Middle East,2021,374,36,62,0,6,2,0
+Saudi Arabia,Middle East,2022,63,178,18,0,14,2,1
+Saudi Arabia,Middle East,2023,33,374,10,2,6,0,1
+Saudi Arabia,Middle East,2024,8,14,2,0,2,0,0
+Senegal,Western Africa,2015,1,0,0,0,0,1,0
+Senegal,Western Africa,2016,55,18,9,3,6,45,0
+Senegal,Western Africa,2017,52,1,2,1,0,49,0
+Senegal,Western Africa,2018,88,29,13,6,7,73,0
+Senegal,Western Africa,2019,52,4,3,1,2,45,0
+Senegal,Western Africa,2020,94,3,12,5,4,76,0
+Senegal,Western Africa,2021,204,24,20,10,6,181,0
+Senegal,Western Africa,2022,203,22,17,11,5,174,0
+Senegal,Western Africa,2023,289,48,13,4,7,232,0
+Senegal,Western Africa,2024,203,19,4,0,4,167,0
+Seychelles,Eastern Africa,2020,11,0,0,0,0,8,0
+Seychelles,Eastern Africa,2021,2,0,0,0,0,2,0
+Seychelles,Eastern Africa,2022,3,0,0,0,0,3,0
+Seychelles,Eastern Africa,2023,4,0,0,0,0,4,0
+Seychelles,Eastern Africa,2024,6,2,0,0,0,6,0
+Sierra Leone,Western Africa,2015,3,0,0,0,0,3,0
+Sierra Leone,Western Africa,2016,24,7,5,3,2,19,0
+Sierra Leone,Western Africa,2017,36,5,8,1,6,25,0
+Sierra Leone,Western Africa,2018,109,10,32,4,28,68,0
+Sierra Leone,Western Africa,2019,125,13,29,9,20,82,0
+Sierra Leone,Western Africa,2020,81,31,19,8,11,60,0
+Sierra Leone,Western Africa,2021,28,2,3,1,2,24,0
+Sierra Leone,Western Africa,2022,43,24,6,0,6,25,0
+Sierra Leone,Western Africa,2023,72,32,18,3,15,40,0
+Sierra Leone,Western Africa,2024,15,4,2,0,2,9,0
+Singapore,Southeast Asia,2020,10,0,0,0,0,2,0
+Singapore,Southeast Asia,2021,4,0,0,0,0,3,0
+Singapore,Southeast Asia,2022,8,0,0,0,0,4,0
+Singapore,Southeast Asia,2023,3,0,0,0,0,2,0
+Singapore,Southeast Asia,2024,6,0,0,0,0,2,0
+Somalia,Eastern Africa,2015,194,287,169,93,45,16,1
+Somalia,Eastern Africa,2016,2645,5862,2251,1130,562,214,1
+Somalia,Eastern Africa,2017,2987,6058,2552,1111,685,211,1
+Somalia,Eastern Africa,2018,3201,5760,2856,1478,620,153,1
+Somalia,Eastern Africa,2019,3096,4986,2808,1426,562,108,1
+Somalia,Eastern Africa,2020,2992,3444,2736,1655,460,153,1
+Somalia,Eastern Africa,2021,3182,3403,3023,2098,365,91,1
+Somalia,Eastern Africa,2022,3495,6645,3086,2062,411,92,1
+Somalia,Eastern Africa,2023,3744,9104,3145,1981,412,131,1
+Somalia,Eastern Africa,2024,3419,5563,2809,1785,354,176,1
+South Africa,Southern Africa,2015,65,18,10,1,9,55,0
+South Africa,Southern Africa,2016,1435,139,79,3,75,1354,1
+South Africa,Southern Africa,2017,1047,117,48,5,43,999,1
+South Africa,Southern Africa,2018,1106,114,48,6,41,1048,1
+South Africa,Southern Africa,2019,1606,199,76,6,69,1519,1
+South Africa,Southern Africa,2020,1861,182,96,3,93,1754,1
+South Africa,Southern Africa,2021,1981,329,123,6,117,1844,1
+South Africa,Southern Africa,2022,2087,296,155,9,146,1911,1
+South Africa,Southern Africa,2023,2083,314,168,4,164,1885,1
+South Africa,Southern Africa,2024,2181,281,146,0,146,1984,1
+South Sudan,Eastern Africa,2015,62,188,61,31,29,0,1
+South Sudan,Eastern Africa,2016,1007,3686,878,441,403,54,1
+South Sudan,Eastern Africa,2017,1228,4848,1069,619,428,48,1
+South Sudan,Eastern Africa,2018,880,1716,772,440,319,29,1
+South Sudan,Eastern Africa,2019,563,1799,507,198,298,32,1
+South Sudan,Eastern Africa,2020,911,2450,836,400,425,63,1
+South Sudan,Eastern Africa,2021,1960,3725,1705,697,992,90,1
+South Sudan,Eastern Africa,2022,2145,3717,1686,716,943,97,1
+South Sudan,Eastern Africa,2023,1835,3058,1437,530,899,104,1
+South Sudan,Eastern Africa,2024,1463,2317,1210,516,684,75,1
+Syria,Middle East,2017,41176,86778,40310,17320,1768,255,1
+Syria,Middle East,2018,26106,51161,23550,8350,1412,580,1
+Syria,Middle East,2019,23838,26940,22016,5550,1420,444,1
+Syria,Middle East,2020,14579,13296,12942,4954,1578,599,1
+Syria,Middle East,2021,13206,9414,12211,3754,2446,430,1
+Syria,Middle East,2022,15769,9882,14469,3814,2284,595,1
+Syria,Middle East,2023,16206,9929,13715,4788,2406,1434,1
+Syria,Middle East,2024,19179,10589,15522,5602,2598,1718,1
+Tanzania,Eastern Africa,2015,1,0,0,0,0,1,0
+Tanzania,Eastern Africa,2016,51,46,15,5,8,32,0
+Tanzania,Eastern Africa,2017,89,280,67,9,56,14,1
+Tanzania,Eastern Africa,2018,55,41,22,4,18,26,0
+Tanzania,Eastern Africa,2019,51,43,24,2,21,18,0
+Tanzania,Eastern Africa,2020,66,51,36,2,34,20,0
+Tanzania,Eastern Africa,2021,77,41,33,5,28,34,0
+Tanzania,Eastern Africa,2022,74,39,31,1,30,29,0
+Tanzania,Eastern Africa,2023,82,23,33,1,32,42,0
+Tanzania,Eastern Africa,2024,130,40,56,1,55,62,0
+Thailand,Southeast Asia,2015,59,10,36,12,6,18,0
+Thailand,Southeast Asia,2016,759,253,533,116,148,129,1
+Thailand,Southeast Asia,2017,514,162,313,73,81,163,1
+Thailand,Southeast Asia,2018,507,117,249,88,69,169,1
+Thailand,Southeast Asia,2019,569,174,284,80,127,193,1
+Thailand,Southeast Asia,2020,1077,104,126,47,53,833,1
+Thailand,Southeast Asia,2021,1284,66,160,46,45,946,0
+Thailand,Southeast Asia,2022,596,43,108,32,14,341,0
+Thailand,Southeast Asia,2023,607,57,136,49,16,323,0
+Thailand,Southeast Asia,2024,496,50,112,39,20,185,0
+Togo,Western Africa,2016,10,5,3,1,2,7,0
+Togo,Western Africa,2017,59,44,9,1,8,50,0
+Togo,Western Africa,2018,47,6,2,1,1,44,0
+Togo,Western Africa,2019,29,9,10,5,5,12,0
+Togo,Western Africa,2020,68,14,24,7,17,40,0
+Togo,Western Africa,2021,34,4,3,1,2,30,0
+Togo,Western Africa,2022,43,81,29,9,15,11,0
+Togo,Western Africa,2023,37,100,25,11,11,5,1
+Togo,Western Africa,2024,61,153,30,9,12,18,1
+Turkey,Middle East,2016,6276,8901,3463,2378,194,2425,1
+Turkey,Middle East,2017,2894,5305,1790,1290,174,860,1
+Turkey,Middle East,2018,4501,1940,1699,1202,202,2432,1
+Turkey,Middle East,2019,6742,1100,1635,968,358,4027,1
+Turkey,Middle East,2020,5303,704,1304,606,254,2669,1
+Turkey,Middle East,2021,5091,410,585,322,84,3328,1
+Turkey,Middle East,2022,6590,370,505,298,66,4588,1
+Turkey,Middle East,2023,7297,282,365,184,116,5160,1
+Turkey,Middle East,2024,8103,94,246,108,56,6239,0
+Uganda,Eastern Africa,2015,15,0,3,0,3,9,0
+Uganda,Eastern Africa,2016,244,278,65,26,36,146,1
+Uganda,Eastern Africa,2017,222,65,64,18,42,138,0
+Uganda,Eastern Africa,2018,360,143,117,18,97,207,1
+Uganda,Eastern Africa,2019,367,161,116,25,91,241,1
+Uganda,Eastern Africa,2020,686,296,287,73,213,373,1
+Uganda,Eastern Africa,2021,1156,507,346,82,249,721,1
+Uganda,Eastern Africa,2022,656,355,234,86,142,362,1
+Uganda,Eastern Africa,2023,554,362,187,49,134,308,1
+Uganda,Eastern Africa,2024,440,239,95,18,74,316,1
+United Arab Emirates,Middle East,2017,1,0,0,0,0,1,0
+United Arab Emirates,Middle East,2018,2,0,0,0,0,2,0
+United Arab Emirates,Middle East,2019,1,0,0,0,0,1,0
+United Arab Emirates,Middle East,2020,5,4,2,0,2,0,0
+United Arab Emirates,Middle East,2021,5,0,4,0,4,0,0
+United Arab Emirates,Middle East,2022,25,0,0,0,0,8,0
+United Arab Emirates,Middle East,2023,5,0,0,0,0,1,0
+United Arab Emirates,Middle East,2024,2,0,0,0,0,2,0
+Vietnam,Southeast Asia,2015,7,1,3,0,3,4,0
+Vietnam,Southeast Asia,2016,64,5,16,0,16,45,0
+Vietnam,Southeast Asia,2017,58,3,18,1,17,38,0
+Vietnam,Southeast Asia,2018,60,3,9,0,9,46,0
+Vietnam,Southeast Asia,2019,58,1,18,1,16,36,0
+Vietnam,Southeast Asia,2020,20,4,6,0,6,11,0
+Vietnam,Southeast Asia,2021,3,0,1,0,1,2,0
+Vietnam,Southeast Asia,2022,11,0,0,0,0,11,0
+Vietnam,Southeast Asia,2023,18,11,3,2,1,14,0
+Vietnam,Southeast Asia,2024,5,1,1,0,1,4,0
+Yemen,Middle East,2015,10002,27174,9355,4018,250,365,1
+Yemen,Middle East,2016,10186,27472,9773,3814,210,123,1
+Yemen,Middle East,2017,10190,31905,9815,4060,144,152,1
+Yemen,Middle East,2018,14843,64780,13997,7220,378,419,1
+Yemen,Middle East,2019,14942,54255,13633,7050,580,452,1
+Yemen,Middle East,2020,13681,38270,11761,7626,826,752,1
+Yemen,Middle East,2021,10684,35809,8890,5358,484,913,1
+Yemen,Middle East,2022,11921,11385,10190,3004,706,549,1
+Yemen,Middle East,2023,10225,4424,6643,4246,1010,2454,1
+Yemen,Middle East,2024,16203,5707,6734,4238,1180,8258,1
+Zambia,Southern Africa,2015,10,0,1,0,1,9,0
+Zambia,Southern Africa,2016,126,6,28,1,27,83,0
+Zambia,Southern Africa,2017,38,2,8,0,8,24,0
+Zambia,Southern Africa,2018,59,17,16,1,15,39,0
+Zambia,Southern Africa,2019,38,11,16,3,13,19,0
+Zambia,Southern Africa,2020,101,40,15,0,15,85,0
+Zambia,Southern Africa,2021,113,16,19,2,17,89,0
+Zambia,Southern Africa,2022,89,12,9,0,9,76,0
+Zambia,Southern Africa,2023,65,14,7,0,7,50,0
+Zambia,Southern Africa,2024,27,10,0,0,0,19,0
+Zimbabwe,Southern Africa,2015,7,0,3,0,3,4,0
+Zimbabwe,Southern Africa,2016,229,7,77,5,72,138,0
+Zimbabwe,Southern Africa,2017,297,9,161,10,150,121,0
+Zimbabwe,Southern Africa,2018,362,27,165,9,154,178,0
+Zimbabwe,Southern Africa,2019,195,42,73,5,68,111,0
+Zimbabwe,Southern Africa,2020,166,21,60,5,54,93,0
+Zimbabwe,Southern Africa,2021,152,25,40,1,37,105,0
+Zimbabwe,Southern Africa,2022,211,32,42,2,39,151,0
+Zimbabwe,Southern Africa,2023,234,40,56,0,55,154,0
+Zimbabwe,Southern Africa,2024,90,19,13,1,12,65,0
+eSwatini,Southern Africa,2016,6,0,0,0,0,6,0
+eSwatini,Southern Africa,2017,3,0,0,0,0,3,0
+eSwatini,Southern Africa,2018,10,0,2,0,2,8,0
+eSwatini,Southern Africa,2019,31,3,5,0,5,26,0
+eSwatini,Southern Africa,2020,36,6,18,1,17,17,0
+eSwatini,Southern Africa,2021,186,46,28,1,27,154,0
+eSwatini,Southern Africa,2022,241,33,70,22,48,131,0
+eSwatini,Southern Africa,2023,84,32,21,1,20,58,0
+eSwatini,Southern Africa,2024,40,10,6,0,6,32,0

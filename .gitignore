@@ -1,0 +1,16 @@
+# Virtual environment
+Conflictpred.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Raw ACLED data (too large for GitHub — download from https://acleddata.com)
+data/ACLED Data_*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
